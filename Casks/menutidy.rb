@@ -1,6 +1,6 @@
 cask "menutidy" do
-  version "2.3.16"
-  sha256 "ebd7ded0a2e7fe5f7bcc1601478ebc3a5e0960971861eb3592ff51d211f6a080"
+  version "2.3.17"
+  sha256 "ed65b34ceef8191809e5ac6b5b1c962cf86fcfb4c83b03fd245ef0c8fcc910f2"
 
   url "https://github.com/PerpetualBeta/MenuTidy/releases/download/v#{version}/MenuTidy.zip"
   name "MenuTidy"
