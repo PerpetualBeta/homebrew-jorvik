@@ -116,6 +116,19 @@
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/copylens.xml"
   },
+  "Glyphary": {
+    "token": "glyphary",
+    "name": "Glyphary",
+    "desc": "The whole of Unicode 16.0.0 in a character map: blocks, emoji, favorites",
+    "homepage": "https://jorviksoftware.cc/apps/glyphary",
+    "bundle": "Glyphary.app",
+    "kind": "app",
+    "bundleID": "cc.jorviksoftware.Glyphary",
+    "zipName": "Glyphary.zip",
+    "macos": "sonoma",
+    "arch": null,
+    "appcast": "https://jorviksoftware.cc/appcasts/glyphary.xml"
+  },
   "HawkEye": {
     "token": "jorvik-hawkeye",
     "name": "HawkEye",
