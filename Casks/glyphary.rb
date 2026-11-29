@@ -1,6 +1,6 @@
 cask "glyphary" do
-  version "1.0.0"
-  sha256 "331c6a40deefeff05e6ce76e5a886a3690c0e3736a4e5f0c376fb8ccc42d9880"
+  version "1.0.1"
+  sha256 "91e9385daa7dbabb50367abbda886d22a1206a12b5e8546375dfb019e104d197"
 
   url "https://github.com/PerpetualBeta/Glyphary/releases/download/v#{version}/Glyphary.zip"
   name "Glyphary"
