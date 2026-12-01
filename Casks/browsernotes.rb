@@ -1,6 +1,6 @@
 cask "browsernotes" do
-  version "2.2.11"
-  sha256 "1f9c7d4c4a518b6df68939afb05222e82595bd954713129a0e712c01b8e4a4e3"
+  version "2.2.12"
+  sha256 "cca33820ea365238b9c51dae223ff080e3efdef29531b2d0fd854acccd7c4c93"
 
   url "https://github.com/PerpetualBeta/BrowserNotes/releases/download/v#{version}/BrowserNotes.zip"
   name "Browser Notes"
