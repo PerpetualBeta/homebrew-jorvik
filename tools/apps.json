@@ -366,5 +366,18 @@
     "macos": "sonoma",
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/savecannes.xml"
+  },
+  "Quiescence": {
+    "token": "quiescence",
+    "name": "Quiescence",
+    "desc": "Menu bar app that hides or quits apps after you stop using them",
+    "homepage": "https://jorviksoftware.cc/utilities/quiescence",
+    "bundle": "Quiescence.app",
+    "kind": "app",
+    "bundleID": "cc.jorviksoftware.Quiescence",
+    "zipName": "Quiescence.zip",
+    "macos": "sonoma",
+    "arch": null,
+    "appcast": "https://jorviksoftware.cc/appcasts/quiescence.xml"
   }
 }
