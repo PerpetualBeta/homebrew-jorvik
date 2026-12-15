@@ -233,6 +233,19 @@
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/nomen.xml"
   },
+  "Quiescence": {
+    "token": "quiescence",
+    "name": "Quiescence",
+    "desc": "Menu bar app that hides or quits apps after you stop using them",
+    "homepage": "https://jorviksoftware.cc/utilities/quiescence",
+    "bundle": "Quiescence.app",
+    "kind": "app",
+    "bundleID": "cc.jorviksoftware.Quiescence",
+    "zipName": "Quiescence.zip",
+    "macos": "sonoma",
+    "arch": null,
+    "appcast": "https://jorviksoftware.cc/appcasts/quiescence.xml"
+  },
   "QuitProtect": {
     "token": "quitprotect",
     "name": "QuitProtect",
@@ -285,6 +298,19 @@
     "arch": null,
     "appcast": null
   },
+  "SaveCannes": {
+    "token": "savecannes",
+    "name": "Save Cannes",
+    "desc": "Screen saver that plays your own films, photographs and live streams",
+    "homepage": "https://jorviksoftware.cc/screensavers/savecannes",
+    "bundle": "Save Cannes.app",
+    "kind": "app",
+    "bundleID": "cc.jorviksoftware.SaveCannes",
+    "zipName": "SaveCannes.zip",
+    "macos": "sonoma",
+    "arch": null,
+    "appcast": "https://jorviksoftware.cc/appcasts/savecannes.xml"
+  },
   "ScreenLock": {
     "token": "screenlock",
     "name": "ScreenLock",
@@ -310,6 +336,19 @@
     "macos": "sonoma",
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/shortcuthud.xml"
+  },
+  "Signalman": {
+    "token": "signalman",
+    "name": "Signalman",
+    "desc": "Menu bar app that switches the Mac's default audio output",
+    "homepage": "https://jorviksoftware.cc/utilities/signalman",
+    "bundle": "Signalman.app",
+    "kind": "app",
+    "bundleID": "cc.jorviksoftware.Signalman",
+    "zipName": "Signalman.zip",
+    "macos": "sonoma",
+    "arch": null,
+    "appcast": "https://jorviksoftware.cc/appcasts/signalman.xml"
   },
   "SpaceMan": {
     "token": "spaceman",
@@ -353,31 +392,5 @@
     "macos": "sonoma",
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/windowpin.xml"
-  },
-  "SaveCannes": {
-    "token": "savecannes",
-    "name": "Save Cannes",
-    "desc": "Screen saver that plays your own films, photographs and live streams",
-    "homepage": "https://jorviksoftware.cc/screensavers/savecannes",
-    "bundle": "Save Cannes.app",
-    "kind": "app",
-    "bundleID": "cc.jorviksoftware.SaveCannes",
-    "zipName": "SaveCannes.zip",
-    "macos": "sonoma",
-    "arch": null,
-    "appcast": "https://jorviksoftware.cc/appcasts/savecannes.xml"
-  },
-  "Quiescence": {
-    "token": "quiescence",
-    "name": "Quiescence",
-    "desc": "Menu bar app that hides or quits apps after you stop using them",
-    "homepage": "https://jorviksoftware.cc/utilities/quiescence",
-    "bundle": "Quiescence.app",
-    "kind": "app",
-    "bundleID": "cc.jorviksoftware.Quiescence",
-    "zipName": "Quiescence.zip",
-    "macos": "sonoma",
-    "arch": null,
-    "appcast": "https://jorviksoftware.cc/appcasts/quiescence.xml"
   }
 }
