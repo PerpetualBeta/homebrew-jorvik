@@ -1,6 +1,6 @@
 cask "activespace" do
-  version "2.3.3"
-  sha256 "2471f4df11992b750d7f5e870957fe622190e32856f97daf6c701a9240000c4d"
+  version "2.3.4"
+  sha256 "22de41341cd081382a39bef1dbd9efd8a96d0ea385e65cb3bf9c523f73f4711d"
 
   url "https://github.com/PerpetualBeta/ActiveSpace/releases/download/v#{version}/ActiveSpace.zip"
   name "ActiveSpace"
