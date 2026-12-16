@@ -1,6 +1,6 @@
 cask "browsercommander" do
-  version "2.1.12"
-  sha256 "21c7a723b9f2bfd70b83e7f7e041059122858004032c4fe5c917aef868674ab5"
+  version "2.1.13"
+  sha256 "fc4f98afd30d9648476e27b8ad47738761603902c5e4d6d6d51a97c6925c2313"
 
   url "https://github.com/PerpetualBeta/BrowserCommander/releases/download/v#{version}/BrowserCommander.zip"
   name "Browser Commander"

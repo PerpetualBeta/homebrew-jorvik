@@ -1,6 +1,6 @@
 cask "windowpin" do
-  version "2.4.1"
-  sha256 "ffc44bb7f90088edea78f031c83a802b686a8bae9d0adfcc16fbe29e80854c5c"
+  version "2.4.2"
+  sha256 "d53c7fe621f68fcdda4a9c955a012de6798730b72392806acc2a195b319a730c"
 
   url "https://github.com/PerpetualBeta/WindowPin/releases/download/v#{version}/WindowPin.zip"
   name "WindowPin"
