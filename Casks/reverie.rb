@@ -1,6 +1,6 @@
 cask "reverie" do
-  version "1.0.10"
-  sha256 "2f6bc4a4b43613b4b609eb844a13c53e6cf20ead94e386ddd62276542781cade"
+  version "1.0.11"
+  sha256 "08bf45af6d3a8c63689870bb3b77d93c79343d5b7208a6269b75b05063297fdf"
 
   url "https://github.com/PerpetualBeta/Reverie/releases/download/v#{version}/Reverie.zip"
   name "Reverie"

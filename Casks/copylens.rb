@@ -1,6 +1,6 @@
 cask "copylens" do
-  version "1.1.13"
-  sha256 "f5cb1a213b4ce751c28dd3dac8a740f88f8e0293c43ff89a2d4c9430ade4178f"
+  version "1.1.14"
+  sha256 "98fa1afd25b42afe76a8a6ecd0d5b02fad5268c2790d16322a82f01b2c39336b"
 
   url "https://github.com/PerpetualBeta/CopyLens/releases/download/v#{version}/CopyLens.zip"
   name "CopyLens"
