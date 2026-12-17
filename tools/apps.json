@@ -233,7 +233,7 @@
     "arch": null,
     "appcast": "https://jorviksoftware.cc/appcasts/nomen.xml"
   },
-  "PixelCity": {
+  "PixelCity-macOS": {
     "token": "pixelcity",
     "name": "Pixel City",
     "desc": "Screen saver that builds a procedural night city tower by tower and flies through it",
