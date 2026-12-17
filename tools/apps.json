@@ -236,7 +236,7 @@
   "PixelCity-macOS": {
     "token": "pixelcity",
     "name": "Pixel City",
-    "desc": "Screen saver that builds a procedural night city tower by tower and flies through it",
+    "desc": "Screen saver that builds a procedural night city and flies through it",
     "homepage": "https://jorviksoftware.cc/screensavers/pixelcity",
     "bundle": "PixelCity.saver",
     "kind": "saver",
@@ -353,7 +353,7 @@
   "Signalman": {
     "token": "signalman",
     "name": "Signalman",
-    "desc": "Menu bar app that switches the Mac's default audio output",
+    "desc": "Menu bar app that switches the default audio output",
     "homepage": "https://jorviksoftware.cc/utilities/signalman",
     "bundle": "Signalman.app",
     "kind": "app",

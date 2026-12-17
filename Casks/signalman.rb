@@ -4,7 +4,7 @@ cask "signalman" do
 
   url "https://github.com/PerpetualBeta/Signalman/releases/download/v#{version}/Signalman.zip"
   name "Signalman"
-  desc "Menu bar app that switches the Mac's default audio output"
+  desc "Menu bar app that switches the default audio output"
   homepage "https://jorviksoftware.cc/utilities/signalman"
 
   livecheck do

@@ -4,7 +4,7 @@ cask "pixelcity" do
 
   url "https://github.com/PerpetualBeta/PixelCity-macOS/releases/download/v#{version}/PixelCity.zip"
   name "Pixel City"
-  desc "Screen saver that builds a procedural night city tower by tower and flies through it"
+  desc "Screen saver that builds a procedural night city and flies through it"
   homepage "https://jorviksoftware.cc/screensavers/pixelcity"
 
   livecheck do
