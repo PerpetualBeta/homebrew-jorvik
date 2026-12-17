@@ -4,7 +4,7 @@ cask "glyphary" do
 
   url "https://github.com/PerpetualBeta/Glyphary/releases/download/v#{version}/Glyphary.zip"
   name "Glyphary"
-  desc "The whole of Unicode 16.0.0 in a character map: blocks, emoji, favorites"
+  desc "Character map of the whole of Unicode 16.0.0: blocks, emoji, favorites"
   homepage "https://jorviksoftware.cc/apps/glyphary"
 
   livecheck do

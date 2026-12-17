@@ -119,7 +119,7 @@
   "Glyphary": {
     "token": "glyphary",
     "name": "Glyphary",
-    "desc": "The whole of Unicode 16.0.0 in a character map: blocks, emoji, favorites",
+    "desc": "Character map of the whole of Unicode 16.0.0: blocks, emoji, favorites",
     "homepage": "https://jorviksoftware.cc/apps/glyphary",
     "bundle": "Glyphary.app",
     "kind": "app",
