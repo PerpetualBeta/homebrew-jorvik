@@ -1,6 +1,6 @@
 cask "savecannes" do
-  version "1.5.6"
-  sha256 "9392f5e0e8ded9275bf889767f77d533cd1df201098e48a7515f694ba4259250"
+  version "1.5.7"
+  sha256 "c97e3c4293d1118e386562d6a19029700bb60307ec660e5d750f1ff4c670fd00"
 
   url "https://github.com/PerpetualBeta/SaveCannes/releases/download/v#{version}/SaveCannes.zip"
   name "Save Cannes"
