@@ -1,6 +1,6 @@
 cask "lookout" do
-  version "1.3.2"
-  sha256 "5f2e68093f821799e006e943c7a78e657b55d5f322e633b15f4aaa5c6bfd1f01"
+  version "1.3.4"
+  sha256 "4d27d18166c519067b1b2d1f75b1a5e38b8d96f114cdde9feb3d84ecd3ad532b"
 
   url "https://github.com/PerpetualBeta/Lookout/releases/download/v#{version}/Lookout.zip"
   name "Lookout"
