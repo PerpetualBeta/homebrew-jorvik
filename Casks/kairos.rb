@@ -1,6 +1,6 @@
 cask "kairos" do
-  version "1.1.7"
-  sha256 "50bdabb065180f4a2d76a87f69ab4fa72acac26105a341c854d2bb36dde9a256"
+  version "1.1.8"
+  sha256 "0e9029bfa3bef97def3a3c21a06840c6229bb8ec5b829dc35c7823e19c32a858"
 
   url "https://github.com/PerpetualBeta/Kairos/releases/download/v#{version}/Kairos.zip"
   name "Kairos"
