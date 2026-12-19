@@ -1,6 +1,6 @@
 cask "strataris" do
-  version "1.0.2"
-  sha256 "f02930511eff6a465f0950214a63ab990093a15979fd88c3748b629b4a0cddd6"
+  version "1.0.3"
+  sha256 "44dd42b5fdacfb9d142b3eb5b6db7c4be553552d94df8df42dda720620e4c680"
 
   url "https://github.com/PerpetualBeta/Strataris/releases/download/v#{version}/Strataris.zip"
   name "Strataris"
