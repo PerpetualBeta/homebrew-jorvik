@@ -1,6 +1,6 @@
 cask "citadel" do
-  version "1.1.3"
-  sha256 "f8b4719dffae8ead12f339e23f7db43fb400211d8f99b9eb3a98d912e749c82d"
+  version "1.1.4"
+  sha256 "235cd256d43314804d7da660fc39d57011fe66c84d5655bbdb8f2f84c0ce7f79"
 
   url "https://github.com/PerpetualBeta/Citadel/releases/download/v#{version}/Citadel.zip"
   name "Citadel"
