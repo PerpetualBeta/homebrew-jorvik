@@ -1,6 +1,6 @@
 cask "screenlock" do
-  version "2.0.19"
-  sha256 "f3326c401db513b10f79410a9b2492aede2cb07862a73110c7885f3487850397"
+  version "2.0.20"
+  sha256 "4502045887c5364c4c5bd45d36d6fa411fa41dfb766cf039141aa52efe8de078"
 
   url "https://github.com/PerpetualBeta/ScreenLock/releases/download/v#{version}/ScreenLock.zip"
   name "ScreenLock"
