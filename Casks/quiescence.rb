@@ -1,6 +1,6 @@
 cask "quiescence" do
-  version "1.0.1"
-  sha256 "4ec8df0a45834fd29e8fe6e56455cf6cd960b7cb7468204efeb3ebf2d4d67439"
+  version "1.0.2"
+  sha256 "4c769cfe5f027fb49ade021acebfff1b00cbad62ba76c3d646719dba81b1c48c"
 
   url "https://github.com/PerpetualBeta/Quiescence/releases/download/v#{version}/Quiescence.zip"
   name "Quiescence"
