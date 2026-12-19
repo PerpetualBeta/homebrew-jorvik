@@ -1,6 +1,6 @@
 cask "rainbowapple" do
-  version "2.0.25"
-  sha256 "ee19daec342345a913aff1066c7dbc7c084ba276c0b9666a84d1ea2429a60c9c"
+  version "2.0.26"
+  sha256 "230dd79d75f9d917e31606fdcd9a46b1c0a5d41d6c611fcbffa98115e712d529"
 
   url "https://github.com/PerpetualBeta/RainbowApple/releases/download/v#{version}/RainbowApple.zip"
   name "RainbowApple"
