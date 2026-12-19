@@ -1,6 +1,6 @@
 cask "signalman" do
-  version "1.0.0"
-  sha256 "1308531b790f55f198b14e87ce7103fd6a6bade0797067e907250ee091d30db4"
+  version "1.0.1"
+  sha256 "4113021699e7641653816c9558adcc390704916e27a8d6eeec9abf76dac8cf4c"
 
   url "https://github.com/PerpetualBeta/Signalman/releases/download/v#{version}/Signalman.zip"
   name "Signalman"
