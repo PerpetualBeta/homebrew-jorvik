@@ -1,6 +1,6 @@
 cask "quitprotect" do
-  version "2.2.14"
-  sha256 "e74ad5a75dfe32a5ff568d4f5811cfbff7f0640742f719b6ee19c1a694f02e86"
+  version "2.2.15"
+  sha256 "b4a25f41f6ee05fb1f20c623b09c1d5731cb8dcfca334a99ea8d6ee1c23a2b1e"
 
   url "https://github.com/PerpetualBeta/QuitProtect/releases/download/v#{version}/QuitProtect.zip"
   name "QuitProtect"
