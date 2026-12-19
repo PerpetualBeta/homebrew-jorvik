@@ -1,6 +1,6 @@
 cask "rainy-day" do
-  version "1.2.4"
-  sha256 "00396bb6acf832b3581496cab6e18351476181c746295594bd9bebcd947004c7"
+  version "1.2.5"
+  sha256 "61adab4fc44be0e7910116d1e49fc92f37bde613cfe64cab560b3fbacf77a32d"
 
   url "https://github.com/PerpetualBeta/RainyDay/releases/download/v#{version}/RainyDay.zip"
   name "Rainy Day"
