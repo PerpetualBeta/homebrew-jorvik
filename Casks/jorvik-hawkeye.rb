@@ -1,6 +1,6 @@
 cask "jorvik-hawkeye" do
-  version "1.0.13"
-  sha256 "23a7fbc39f1bcd3e2c5f0cb7e47d3be122a3d18f5b1aec79a5db33cd71e6be85"
+  version "1.0.14"
+  sha256 "5eaf1f336ecbe5a0c301db74224dcf22e6eb01160c7078d663e84eeb6e322216"
 
   url "https://github.com/PerpetualBeta/HawkEye/releases/download/v#{version}/HawkEye.zip"
   name "HawkEye"
