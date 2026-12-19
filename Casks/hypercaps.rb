@@ -1,6 +1,6 @@
 cask "hypercaps" do
-  version "2.0.21"
-  sha256 "dfb0c3b0ef4c621513c280a3576a4a27822faa7ad1597d3bf429ef9e4af65d90"
+  version "2.0.22"
+  sha256 "b14028e607a0c8eadbd6bcae51a4d72f4fd1e47dee5bbe3f2ee9c153cac3f257"
 
   url "https://github.com/PerpetualBeta/HyperCaps/releases/download/v#{version}/HyperCaps.zip"
   name "HyperCaps"
