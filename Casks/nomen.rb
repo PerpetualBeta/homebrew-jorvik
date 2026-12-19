@@ -1,6 +1,6 @@
 cask "nomen" do
-  version "1.0.5"
-  sha256 "29ca14f06e44a9ba38cfbe33d7b3ce22773da2fcb0f08a042836f23fee10d787"
+  version "1.0.6"
+  sha256 "4d69472813a46c0a23efc525d9a91e01e7c6c5c01655ef54da260cdba65789d2"
 
   url "https://github.com/PerpetualBeta/Nomen/releases/download/v#{version}/Nomen.zip"
   name "Nomen"
