@@ -1,6 +1,6 @@
 cask "mirrorguard" do
-  version "1.0.23"
-  sha256 "6591dccb2e88b6d63d974bf20e90e2c7f7a45ca1b79c152aaf25126d85f1b6d2"
+  version "1.0.24"
+  sha256 "9fc7d7481b2345622112ee42a9b4a3f8fe875820f9f73d0658975db4b06917f5"
 
   url "https://github.com/PerpetualBeta/MirrorGuard/releases/download/v#{version}/MirrorGuard.zip"
   name "MirrorGuard"
