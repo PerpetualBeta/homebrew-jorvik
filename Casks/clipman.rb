@@ -1,6 +1,6 @@
 cask "clipman" do
-  version "2.0.33"
-  sha256 "ca8761fb6fd5b81213fd404e4df7164b9070032fbaf196abeb9d42b17077ed1f"
+  version "2.0.34"
+  sha256 "4f2c3c80f8ebc94f99bdc01fa464ab3497217b733fb0369228c24442b5e50490"
 
   url "https://github.com/PerpetualBeta/ClipMan/releases/download/v#{version}/ClipMan.zip"
   name "ClipMan"
