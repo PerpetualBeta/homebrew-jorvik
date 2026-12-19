@@ -1,6 +1,6 @@
 cask "asciisaver" do
-  version "2.1.4"
-  sha256 "17aede8f91771e63c1a22048b37e0587669d5ee3e8809b9d5407c42de3f23790"
+  version "2.1.5"
+  sha256 "25e24ff18d2803050c5afc5e1bc5bf0bf8cd5bbfc706acee181194ad42404624"
 
   url "https://github.com/PerpetualBeta/ASCIISaver/releases/download/v#{version}/ASCIISaver.zip"
   name "ASCII Saver"
