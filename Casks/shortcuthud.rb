@@ -1,6 +1,6 @@
 cask "shortcuthud" do
-  version "2.0.21"
-  sha256 "8ce2db5e4331103745b3e61dc7eceabf8a649bb51a3aa4845332876fa2a9fa37"
+  version "2.0.22"
+  sha256 "ee756e76941e3f2f8d0af7d261de0bf80c556efb4e9b4fd8917653adda613d6b"
 
   url "https://github.com/PerpetualBeta/ShortcutHUD/releases/download/v#{version}/ShortcutHUD.zip"
   name "ShortcutHUD"
