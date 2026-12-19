@@ -1,6 +1,6 @@
 cask "ballast" do
-  version "1.1.17"
-  sha256 "50264fa9f189d4b4c92948037f9f74742c40aa8d4f7e020fb166ce95d4d1342e"
+  version "1.1.18"
+  sha256 "b1014256c8225e4d57fa4bc0dd89b7e899f3e4542d8750d92947edd5536fd7bb"
 
   url "https://github.com/PerpetualBeta/Ballast/releases/download/v#{version}/Ballast.zip"
   name "Ballast"
