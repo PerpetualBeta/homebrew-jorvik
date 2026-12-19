@@ -1,6 +1,6 @@
 cask "calendarupcoming" do
-  version "2.1.15"
-  sha256 "5448c81ee8d08ffb514f5a893392a4379af683f6fea34ab3c49b56e88e5854c8"
+  version "2.1.16"
+  sha256 "7ec41e181a2cbafb97d55ccca3515935bb8aaf152989cbe6c790eea57702c8d5"
 
   url "https://github.com/PerpetualBeta/CalendarUpcoming/releases/download/v#{version}/CalendarUpcoming.zip"
   name "CalendarUpcoming"
