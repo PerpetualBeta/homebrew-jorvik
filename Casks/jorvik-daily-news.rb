@@ -1,6 +1,6 @@
 cask "jorvik-daily-news" do
-  version "1.12.3"
-  sha256 "6decb71066bc1dd5d2babbf68622956399d71aa1f72863731f34ac2550671361"
+  version "1.12.4"
+  sha256 "65769ebdedc2b16052f9621c53529a84a1e1bf24e397a0d03fc3dbe0b02cbed6"
 
   url "https://github.com/PerpetualBeta/JorvikDailyNews/releases/download/v#{version}/JorvikDailyNews.zip"
   name "Jorvik Daily News"
